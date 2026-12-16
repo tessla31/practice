@@ -1,13 +1,10 @@
-.obraz {
-    color: rebeccapurple;
-}
-*{box-sizing: border-box;}
-.box{
+*{box-sizing:border-box;}
+*{border: 1px solid red;}
+.box    {
     display: block;
     width: 100px;
     height: 50px;
-    background-color: aqua;
-    border: 1px solid red;
-    padding: 10px;
-    margin: 10px ;
+    background-color: peru;
+    margin-bottom: 20px;
 }
+
