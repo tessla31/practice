@@ -1,12 +1,13 @@
-body {
-
+.obraz {
+    color: rebeccapurple;
 }
-
-
-.emmet{}
-
-
-#i{
-
+*{box-sizing: border-box;}
+.box{
+    display: block;
+    width: 100px;
+    height: 50px;
+    background-color: aqua;
+    border: 1px solid red;
+    padding: 10px;
+    margin: 10px ;
 }
-
